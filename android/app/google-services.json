@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "347647104231",
+    "project_id": "app-project-494020",
+    "storage_bucket": "app-project-494020.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347647104231:android:959610ddf6b51124db7e42",
+        "android_client_info": {
+          "package_name": "com.example.parking_finder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "347647104231-j5u6ua6pklaqokuuvsgm9rsg37cs2nkb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.parking_finder",
+            "certificate_hash": "e4007fc8161560303fd03e36e2df46201ea24d7b"
+          }
+        },
+        {
+          "client_id": "347647104231-uuuuec8ve1va9l6o9sdal613nmo4pg01.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAescSnPn4QhCU05Q55CiXfmxodxdL8bGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "347647104231-uuuuec8ve1va9l6o9sdal613nmo4pg01.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
